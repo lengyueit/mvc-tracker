@@ -118,7 +118,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-17",
-    "last_checked": "2026-12-03",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -188,7 +188,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-16",
-    "last_checked": "2026-12-03",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 64
   },
@@ -218,7 +218,7 @@
       "anchor graph"
     ],
     "first_seen": "2026-11-15",
-    "last_checked": "2026-12-03",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -250,7 +250,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-11-15",
-    "last_checked": "2026-12-03",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 64
   },
@@ -283,7 +283,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-14",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -314,7 +314,7 @@
       "federated MVC"
     ],
     "first_seen": "2026-11-14",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -348,7 +348,7 @@
       "IMVC"
     ],
     "first_seen": "2026-11-14",
-    "last_checked": "2026-12-03",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -952,7 +952,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-10-01",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 64
   },
@@ -982,7 +982,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-09-30",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -1013,7 +1013,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-09-29",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -1422,7 +1422,7 @@
       "MVC"
     ],
     "first_seen": "2026-09-15",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -1548,7 +1548,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-18",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 64
   },
@@ -1643,7 +1643,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 72
   },
@@ -1707,7 +1707,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 64
   },
@@ -1742,7 +1742,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 64
   },
@@ -1845,7 +1845,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 64
   },
@@ -1879,7 +1879,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 64
   },
@@ -1912,7 +1912,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -1948,7 +1948,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-03",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 72
   },
@@ -2075,6 +2075,40 @@
     "relevance_score": 56
   },
   {
+    "title": "Robust Graph Contrastive Learning for Incomplete Multi-view Clustering",
+    "authors": [
+      "De-Yi Zhuang",
+      "Jian Dai",
+      "Xing-Feng Li",
+      "Xi Wu",
+      "Yuan Sun",
+      "Zhen-Wen Ren"
+    ],
+    "year": 2025,
+    "venue": "International Joint Conference on Artificial Intelligence",
+    "doi": "10.24963/ijcai.2025/810",
+    "arxiv_id": "",
+    "semantic_scholar_id": "2679361fb95be3233d4e2effbfe61ec129a63309",
+    "openalex_id": "",
+    "pdf_url": "https://www.ijcai.org/proceedings/2025/0810.pdf",
+    "code_url": "",
+    "abstract": "In recent years, multi-view clustering (MVC) has become a promising approach for analyzing heterogeneous multi-source data. However, during the collection of multi-view data, factors such as environmental interference or sensor failure often lead to the loss of view sample data, resulting in incomplete multi-view clustering (IMVC). Graph contrastive IMVC has demonstrated promising performance as an effective solution, which typically utilizes in-graph instances as positive pairs and out-of-graph instances as negative pairs. However, the construction of positive and negative pairs in this paradigm inevitably leads to graph noise Correspondence (GNC). To this end, we propose a new IMVC framework, namely robust graph contrastive learning (RGCL). Specifically, RGCL first completes the missing data by using a multi-view consistency transfer relationship graph. Then, to mitigate the impact of false negative pairs from graph contrastive, we propose noise-robust graph contrastive learning to mine intra-view consistency accurately. Finally, we present cross-view graph-level alignment to fully exploit the complementary information across different views. Experimental results on the six multi-view datasets demonstrate that our RGCL exhibits superiority and effectiveness compared with 9 state-of-the-art IMVC methods. The source code is available at https://github.com/DYZ163/RGCL.git.",
+    "source": [
+      "semantic_scholar"
+    ],
+    "id": "2025-robust-graph-contrastive-learning-for-incomplete-multi-view-clustering-290851f4e0",
+    "team": "unknown",
+    "topic": [
+      "IMVC",
+      "contrastive MVC",
+      "robust MVC"
+    ],
+    "first_seen": "2026-12-04",
+    "last_checked": "2026-12-04",
+    "status": "new",
+    "relevance_score": 64
+  },
+  {
     "title": "Auto-weighted graph tensor and rank-constrained bipartite graph fusion for multi-view clustering",
     "authors": [
       "Jie Zhang",
@@ -2182,7 +2216,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-11-16",
-    "last_checked": "2026-11-25",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 64
   },
@@ -2216,7 +2250,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-16",
-    "last_checked": "2026-11-25",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 64
   },
@@ -2252,7 +2286,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-11-16",
-    "last_checked": "2026-11-25",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -2316,7 +2350,7 @@
       "MVC"
     ],
     "first_seen": "2026-11-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -2485,7 +2519,7 @@
       "anchor graph"
     ],
     "first_seen": "2026-10-24",
-    "last_checked": "2026-10-24",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 64
   },
@@ -2807,7 +2841,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-09-06",
-    "last_checked": "2026-11-25",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -3660,7 +3694,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-11",
-    "last_checked": "2026-11-23",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -3823,7 +3857,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-11-25",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 64
   },
@@ -3916,7 +3950,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -3947,7 +3981,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 64
   },
@@ -3976,7 +4010,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -4008,7 +4042,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 64
   },
@@ -4108,7 +4142,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 64
   },
@@ -4145,7 +4179,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 64
   },
@@ -4177,7 +4211,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 72
   },
@@ -4212,7 +4246,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -4247,7 +4281,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -4284,7 +4318,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -4321,7 +4355,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -4355,7 +4389,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-11-03",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 56
   },
@@ -5235,7 +5269,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 51
   },
@@ -5264,7 +5298,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 67
   },
@@ -5298,7 +5332,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 59
   },
@@ -5331,7 +5365,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-11-25",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 59
   },
@@ -5816,7 +5850,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 75
   },
@@ -5847,7 +5881,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 67
   },
@@ -5879,7 +5913,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 59
   },
@@ -5975,7 +6009,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-11-02",
-    "last_checked": "2026-11-25",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 51
   },
@@ -6196,7 +6230,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 59
   },
@@ -6617,7 +6651,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 59
   },
@@ -6979,7 +7013,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 59
   },
@@ -7011,7 +7045,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-02",
+    "last_checked": "2026-12-04",
     "status": "new",
     "relevance_score": 67
   },
