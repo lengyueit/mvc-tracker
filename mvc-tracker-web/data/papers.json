@@ -118,7 +118,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-17",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 56
   },
@@ -188,7 +188,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-16",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 64
   },
@@ -218,7 +218,7 @@
       "anchor graph"
     ],
     "first_seen": "2026-11-15",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 56
   },
@@ -250,7 +250,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-11-15",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 64
   },
@@ -283,7 +283,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-14",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 56
   },
@@ -314,7 +314,7 @@
       "federated MVC"
     ],
     "first_seen": "2026-11-14",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 56
   },
@@ -348,7 +348,7 @@
       "IMVC"
     ],
     "first_seen": "2026-11-14",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 56
   },
@@ -952,7 +952,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-10-01",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 64
   },
@@ -982,7 +982,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-09-30",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 56
   },
@@ -1013,7 +1013,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-09-29",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 56
   },
@@ -1422,7 +1422,7 @@
       "MVC"
     ],
     "first_seen": "2026-09-15",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 56
   },
@@ -1548,7 +1548,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-18",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 64
   },
@@ -1643,7 +1643,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 72
   },
@@ -1707,7 +1707,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 64
   },
@@ -1742,7 +1742,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 64
   },
@@ -1845,7 +1845,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 64
   },
@@ -1879,7 +1879,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 64
   },
@@ -1912,7 +1912,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 56
   },
@@ -1948,7 +1948,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 72
   },
@@ -2350,7 +2350,7 @@
       "MVC"
     ],
     "first_seen": "2026-11-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 56
   },
@@ -2653,7 +2653,7 @@
       "MVC"
     ],
     "first_seen": "2026-10-11",
-    "last_checked": "2026-10-11",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 56
   },
@@ -3950,7 +3950,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 56
   },
@@ -3981,7 +3981,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 64
   },
@@ -4010,7 +4010,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 56
   },
@@ -4042,7 +4042,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 64
   },
@@ -4142,7 +4142,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 64
   },
@@ -4179,7 +4179,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 64
   },
@@ -4211,7 +4211,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 72
   },
@@ -4246,7 +4246,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 56
   },
@@ -4281,7 +4281,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 56
   },
@@ -4318,7 +4318,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 56
   },
@@ -4355,7 +4355,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 56
   },
@@ -4486,7 +4486,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-10-11",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 64
   },
@@ -4579,7 +4579,7 @@
       "MVC"
     ],
     "first_seen": "2026-10-11",
-    "last_checked": "2026-10-11",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 51
   },
@@ -4839,7 +4839,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-20",
-    "last_checked": "2026-11-23",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 51
   },
@@ -4938,7 +4938,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-14",
-    "last_checked": "2026-11-17",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 59
   },
@@ -5269,7 +5269,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 51
   },
@@ -5298,7 +5298,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 67
   },
@@ -5332,7 +5332,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 59
   },
@@ -5850,7 +5850,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 75
   },
@@ -5881,7 +5881,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 67
   },
@@ -5913,7 +5913,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 59
   },
@@ -6230,7 +6230,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 59
   },
@@ -6549,7 +6549,7 @@
       "IMVC"
     ],
     "first_seen": "2026-08-14",
-    "last_checked": "2026-11-17",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 59
   },
@@ -6651,7 +6651,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 59
   },
@@ -6850,7 +6850,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-20",
-    "last_checked": "2026-11-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 59
   },
@@ -6884,7 +6884,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-16",
-    "last_checked": "2026-11-16",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 59
   },
@@ -7013,7 +7013,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 59
   },
@@ -7045,7 +7045,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-06",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 67
   },
@@ -7331,7 +7331,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-11",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 59
   },
@@ -7457,7 +7457,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-09-13",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 51
   },
@@ -7486,7 +7486,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-09-13",
+    "last_checked": "2026-12-07",
     "status": "new",
     "relevance_score": 51
   },
@@ -7518,5 +7518,34 @@
     "last_checked": "2026-11-22",
     "status": "new",
     "relevance_score": 59
+  },
+  {
+    "title": "Multi-View Clustering and Feature Learning via Structured Sparsity",
+    "authors": [
+      "Hua Wang",
+      "F. Nie",
+      "Heng Huang"
+    ],
+    "year": 2013,
+    "venue": "International Conference on Machine Learning",
+    "doi": "",
+    "arxiv_id": "",
+    "semantic_scholar_id": "e9c22584df6369dc443712aa02b6749c025996cf",
+    "openalex_id": "",
+    "pdf_url": "https://www.semanticscholar.org/paper/e9c22584df6369dc443712aa02b6749c025996cf",
+    "code_url": "",
+    "abstract": "",
+    "source": [
+      "semantic_scholar"
+    ],
+    "id": "2013-multi-view-clustering-and-feature-learning-via-structured-sparsity-5e3b7ef0cb",
+    "team": "unknown",
+    "topic": [
+      "MVC"
+    ],
+    "first_seen": "2026-12-07",
+    "last_checked": "2026-12-07",
+    "status": "new",
+    "relevance_score": 51
   }
 ]
