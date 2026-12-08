@@ -1,5 +1,63 @@
 [
   {
+    "title": "Graph-regularized deep tensor decomposition for multi-view clustering of heterogeneous healthcare data",
+    "authors": [
+      "Saya Egashira",
+      "Meng Zhao"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "",
+    "arxiv_id": "2612.09125v1",
+    "semantic_scholar_id": "",
+    "openalex_id": "",
+    "pdf_url": "http://arxiv.org/pdf/2612.09125v1",
+    "code_url": "",
+    "abstract": "Multi-view clustering has emerged as an important approach for integrating heterogeneous healthcare data and discovering underlying patient subgroups. Tensor decomposition naturally models multidimensional data structures, whereas conventional matrix factorization-based approaches do not explicitly preserve the original feature modes of tensor-valued observations. To integrate structurally heterogeneous data while incorporating hierarchical factorization, we propose a graph-regularized deep tensor decomposition framework for multi-view clustering (GDTD-MVC). GDTD-MVC performs view-specific decomposition and progressively factorizes the participant-mode factors through successive nonnegative factorizations to learn a shared consensus representation. Graph Laplacian regularization preserves local neighborhood structures, while adaptive view weighting accounts for differences in view contributions. An alternating optimization algorithm is developed, and the convergence of its objective values under suitable conditions and its per-iteration computational complexity are analyzed. The proposed method is evaluated through simulation studies and a real-world inflammatory bowel disease multi-omics case study to investigate its clustering performance and representation properties. The simulation results demonstrate the parameter efficiency of tensor feature-mode factorization and the conditional benefits of graph regularization and adaptive view weighting. Overall, the results illustrate the potential of structure-preserving tensor-based representation learning and graph-regularized multi-view integration for analyzing complex multi-view healthcare data.",
+    "source": [
+      "arxiv"
+    ],
+    "id": "2026-graph-regularized-deep-tensor-decomposition-for-multi-view-clustering-of-9d26754641",
+    "team": "unknown",
+    "topic": [
+      "deep MVC"
+    ],
+    "first_seen": "2026-12-08",
+    "last_checked": "2026-12-08",
+    "status": "new",
+    "relevance_score": 56
+  },
+  {
+    "title": "Anchor Tensor Factorization with Manifold Regularization: A Unified Framework for Multi-view Clustering",
+    "authors": [
+      "Jiayi Wang",
+      "Ming Yang",
+      "Jingyu Wang",
+      "Changzhong Wang"
+    ],
+    "year": 2026,
+    "venue": "ACM Transactions on Intelligent Systems and Technology",
+    "doi": "10.1145/3848628",
+    "arxiv_id": "",
+    "semantic_scholar_id": "",
+    "openalex_id": "https://openalex.org/W7214228929",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3848628",
+    "code_url": "",
+    "abstract": "With the data explosion, the efficiency of complex multi-view data processing and clustering remains a critical challenge. Non-negative Matrix Factorization (NMF) has garnered widespread attention in Multi-view Clustering (MVC) due to its interpretability and efficiency. However, traditional NMF-based MVC approaches process each view separately, which fails to capture cross-view relationships. Considering these issues, this article presents an innovative MVC method utilizing orthogonal non-negative anchor tensor factorization, termed ATFMC. This model employs a shared-nearest-neighbor density peaks clustering algorithm, which integrates cross-view features to select high-quality anchors. After constructing the anchor tensor by stacking anchor graphs, we apply one-side orthogonal non-negative tensor factorization to it. This approach improves interpretability and eliminates post-processing steps for cluster label extraction. To accurately approximate the tensor rank, the tensor Schatten \\( p \\) -norm is employed on the rotated clustering indicator tensor. In addition, anchor-driven manifold regularization is leveraged to preserve the local geometric relationships among anchors, ensuring consistent topological connectivity across views. An efficient optimization algorithm is proposed, with proven convergence of its iterative sequence to a Karush–Kuhn–Tucker (KKT) critical point. Numerous experiments on multiple benchmark datasets demonstrate that ATFMC achieves superior clustering performance.",
+    "source": [
+      "openalex"
+    ],
+    "id": "2026-anchor-tensor-factorization-with-manifold-regularization-a-unified-frame-d233427ea4",
+    "team": "unknown",
+    "topic": [
+      "anchor graph"
+    ],
+    "first_seen": "2026-12-08",
+    "last_checked": "2026-12-08",
+    "status": "new",
+    "relevance_score": 64
+  },
+  {
     "title": "Noise-Aware Hierarchical Tensor Fusion for Multi-View Clustering",
     "authors": [
       "Bo Zhong",
@@ -118,7 +176,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-17",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 56
   },
@@ -188,7 +246,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-16",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 64
   },
@@ -218,7 +276,7 @@
       "anchor graph"
     ],
     "first_seen": "2026-11-15",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 56
   },
@@ -250,7 +308,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-11-15",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 64
   },
@@ -283,7 +341,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-14",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 56
   },
@@ -314,7 +372,7 @@
       "federated MVC"
     ],
     "first_seen": "2026-11-14",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 56
   },
@@ -952,7 +1010,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-10-01",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 64
   },
@@ -982,7 +1040,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-09-30",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 56
   },
@@ -1013,7 +1071,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-09-29",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 56
   },
@@ -1422,7 +1480,7 @@
       "MVC"
     ],
     "first_seen": "2026-09-15",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 56
   },
@@ -1548,7 +1606,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-18",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 64
   },
@@ -1643,7 +1701,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 72
   },
@@ -1707,7 +1765,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 64
   },
@@ -1742,7 +1800,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 64
   },
@@ -1845,7 +1903,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 64
   },
@@ -1879,7 +1937,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 64
   },
@@ -1912,7 +1970,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 56
   },
@@ -1948,7 +2006,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 72
   },
@@ -2350,7 +2408,7 @@
       "MVC"
     ],
     "first_seen": "2026-11-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 56
   },
@@ -2653,7 +2711,7 @@
       "MVC"
     ],
     "first_seen": "2026-10-11",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 56
   },
@@ -3950,7 +4008,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 56
   },
@@ -3981,7 +4039,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 64
   },
@@ -4010,7 +4068,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 56
   },
@@ -4042,7 +4100,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 64
   },
@@ -4142,7 +4200,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 64
   },
@@ -4179,7 +4237,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 64
   },
@@ -4211,7 +4269,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 72
   },
@@ -4246,7 +4304,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 56
   },
@@ -4281,7 +4339,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 56
   },
@@ -4318,7 +4376,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 56
   },
@@ -4355,7 +4413,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 56
   },
@@ -4486,7 +4544,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 64
   },
@@ -4579,7 +4637,7 @@
       "MVC"
     ],
     "first_seen": "2026-10-11",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 51
   },
@@ -5269,7 +5327,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 51
   },
@@ -5298,7 +5356,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 67
   },
@@ -5332,7 +5390,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 59
   },
@@ -5850,7 +5908,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 75
   },
@@ -5881,7 +5939,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 67
   },
@@ -5913,7 +5971,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 59
   },
@@ -6230,7 +6288,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 59
   },
@@ -6651,7 +6709,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 59
   },
@@ -7013,7 +7071,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 59
   },
@@ -7045,7 +7103,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 67
   },
@@ -7457,7 +7515,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 51
   },
@@ -7486,7 +7544,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 51
   },
@@ -7544,7 +7602,7 @@
       "MVC"
     ],
     "first_seen": "2026-12-07",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "status": "new",
     "relevance_score": 51
   }
