@@ -1,5 +1,107 @@
 [
   {
+    "title": "Strength Lies in Difference: Complementary Information-Guided Anchor Multi-view Clustering",
+    "authors": [
+      "Jipeng Deng",
+      "Weikai Li",
+      "Yang Cao",
+      "Qilin Wang",
+      "Xinbo Gao"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "",
+    "arxiv_id": "2612.13181v1",
+    "semantic_scholar_id": "",
+    "openalex_id": "",
+    "pdf_url": "http://arxiv.org/pdf/2612.13181v1",
+    "code_url": "",
+    "abstract": "Anchor-based multi-view clustering offers a promising way to substantially reduce model complexity and computational overhead. However, prevailing anchor-based methods commonly neglect the heterogeneous yet complementary relationships among features across different views, as well as the intrinsic significance of view-specific information. This omission greatly diminishes both the expressiveness and discriminative capacity of the resulting consensus representation. To address this limitation, we propose Complementary Information-Guided Anchor Multi-View Clustering (CIGA-MvC). In this framework, anchors serve as a core mechanism for thoroughly extracting and integrating complementary information across multiple views. Specifically, CIGA-MvC imposes complementary independence constraints to preserve the distinctiveness of each view's complementary components, while facilitating cross-view constraint propagation via these anchor points. The model thus learns compact consensus features with enhanced representational capacity. By explicitly disentangling consensus and complementary components, our method improves clustering stability, strengthens the discriminative capability of consensus representations, and achieves superior overall clustering performance. Unlike conventional approaches, our framework integrates anchors directly into the representation learning process. This design fully exploits cross-view complementary information while maintaining computational efficiency on large-scale datasets. Extensive experiments on widely used benchmarks demonstrate that CIGA-MvC achieves higher clustering accuracy and strong scalability, performing comparably to or better than most existing multi-view clustering methods on most evaluated datasets.",
+    "source": [
+      "arxiv"
+    ],
+    "id": "2026-strength-lies-in-difference-complementary-information-guided-anchor-mult-7db261ce2c",
+    "team": "unknown",
+    "topic": [
+      "anchor graph",
+      "deep MVC"
+    ],
+    "first_seen": "2026-12-09",
+    "last_checked": "2026-12-09",
+    "status": "new",
+    "relevance_score": 56
+  },
+  {
+    "title": "Kernel-Level Noise and Redundancy Robust Multiple Kernel K-Means Clustering",
+    "authors": [
+      "Jianzhong Zhang",
+      "Yi Zhang",
+      "Weixuan Liang",
+      "En Zhu",
+      "Xinwang Liu",
+      "Xiaolong Li",
+      "Kunlun He"
+    ],
+    "year": 2026,
+    "venue": "ACM International Conference on Multimedia (ACM MM)",
+    "doi": "10.1145/3767308.3836591",
+    "arxiv_id": "",
+    "semantic_scholar_id": "",
+    "openalex_id": "https://openalex.org/W7225327892",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3767308.3836591",
+    "code_url": "",
+    "abstract": "Multiple Kernel Clustering (MKC) has emerged as a mainstream unsupervised technique for multi-modal fusion. It constructs a consensus clustering structure by linearly combining base kernels, which relies on the idealized assumption that input views possess both consistency and complementarity. However, in real-world applications, this assumption is frequently violated by severe kernel-level noise and redundancy. We find that even purely redundant kernels can degrade clustering performance rather than enhancing consensus, while kernel-level noise causes even severe impacts. Nevertheless, existing MKC algorithms generally lack a robust architecture and suffer from severe weight diversion, failing to mitigate such kernel-level corruption and ultimately leading to severe clustering instability. To address this limitation, we propose the Kernel-Level Noise and Redundancy Robust Multiple Kernel K-Means (KNR-MKKM) method, which explicitly decouples kernel purification from weight learning. First, we quantify base kernels using spectral features and global similarity, applying Otsu's method to discard severely corrupted kernel-level noise. Next, we employ hierarchical clustering to merge highly overlapping kernels, effectively mitigating kernel-level redundancy. Finally, utilizing the purified kernel set, we introduce a Consensus Reinforcement Regularizer within a Min-Max optimization framework to explicitly reward high-consensus valid views. Extensive experiments on 8 benchmark datasets demonstrate that KNR-MKKM significantly outperforms state-of-the-art MKC baselines in both clustering accuracy and robust stability.",
+    "source": [
+      "openalex"
+    ],
+    "id": "2026-kernel-level-noise-and-redundancy-robust-multiple-kernel-k-means-cluster-6ab2d6c58f",
+    "team": "liu-xinwang",
+    "topic": [
+      "robust MVC",
+      "multiple kernel clustering"
+    ],
+    "first_seen": "2026-12-09",
+    "last_checked": "2026-12-09",
+    "status": "new",
+    "relevance_score": 56
+  },
+  {
+    "title": "Active Quality Assessment and Hierarchical Aggregation for Incomplete Multi-View Multi-Label Classification",
+    "authors": [
+      "Kewei Wen",
+      "Jun-Tao Tang",
+      "Bob Zhang",
+      "Yanghao Zhou",
+      "Chao Huang",
+      "Jie Wen",
+      "Chengliang Liu"
+    ],
+    "year": 2026,
+    "venue": "ACM International Conference on Multimedia (ACM MM)",
+    "doi": "10.1145/3767308.3835010",
+    "arxiv_id": "",
+    "semantic_scholar_id": "",
+    "openalex_id": "https://openalex.org/W7225433755",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3767308.3835010",
+    "code_url": "",
+    "abstract": "Multi-view learning and multi-label classification are both vibrant research areas, and their composite task, multi-view multi-label classification, has drawn growing attention. In this paper, we propose an Active Quality Assessment and Hierarchical Aggregation (AQA-HA) framework, which abandons the explicit shared-private feature decoupling and instead enables the model to adaptively extract multi-granularity features at multiple scales. Concretely, we propose a pyramid-style hierarchical aggregation module to progressively fuse coarse-to-fine feature, mitigating information dilution from coarse averaging and avoiding insufficient view decoupling. Besides, an active quality assessment module is proposed to produce instance-level quality scores by combining representation uncertainty, and is adopted to dynamic fusion during both training and inference. To enhance multi-view consistency, we introduce a view quality-guided contrastive learning strategy to conduct effective multi-view aggregation. This design not only improves the flexibility of representation learning, but also allows the model to emphasize more informative views while suppressing noisy or unreliable ones in a task-aware manner. Moreover, the proposed framework can naturally handle both missing views and missing labels within a unified variational learning paradigm. Extensive experiments on multiple benchmarks show that AQA-HA consistently outperforms strong baselines in all metrics, while maintaining stable advantages on fully complete data, demonstrating good robustness and generalization.",
+    "source": [
+      "openalex"
+    ],
+    "id": "2026-active-quality-assessment-and-hierarchical-aggregation-for-incomplete-mu-d525362721",
+    "team": "hit-shenzhen-wen",
+    "topic": [
+      "IMVC",
+      "contrastive MVC",
+      "robust MVC",
+      "deep MVC"
+    ],
+    "first_seen": "2026-12-09",
+    "last_checked": "2026-12-09",
+    "status": "new",
+    "relevance_score": 56
+  },
+  {
     "title": "Graph-regularized deep tensor decomposition for multi-view clustering of heterogeneous healthcare data",
     "authors": [
       "Saya Egashira",
@@ -23,7 +125,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-12-08",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 56
   },
@@ -53,7 +155,7 @@
       "anchor graph"
     ],
     "first_seen": "2026-12-08",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 64
   },
@@ -176,7 +278,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-17",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 56
   },
@@ -276,7 +378,7 @@
       "anchor graph"
     ],
     "first_seen": "2026-11-15",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 56
   },
@@ -308,7 +410,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-11-15",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 64
   },
@@ -341,7 +443,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-14",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 56
   },
@@ -372,7 +474,7 @@
       "federated MVC"
     ],
     "first_seen": "2026-11-14",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 56
   },
@@ -1010,7 +1112,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-10-01",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 64
   },
@@ -1040,7 +1142,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-09-30",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 56
   },
@@ -1071,7 +1173,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-09-29",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 56
   },
@@ -1606,7 +1708,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-18",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 64
   },
@@ -1701,7 +1803,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 72
   },
@@ -1765,7 +1867,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 64
   },
@@ -1800,7 +1902,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 64
   },
@@ -1903,7 +2005,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 64
   },
@@ -1937,7 +2039,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 64
   },
@@ -1970,7 +2072,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 56
   },
@@ -2006,7 +2108,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 72
   },
@@ -2408,7 +2510,7 @@
       "MVC"
     ],
     "first_seen": "2026-11-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 56
   },
@@ -4008,7 +4110,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 56
   },
@@ -4039,7 +4141,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 64
   },
@@ -4068,7 +4170,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 56
   },
@@ -4100,7 +4202,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 64
   },
@@ -4200,7 +4302,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 64
   },
@@ -4237,7 +4339,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 64
   },
@@ -4269,7 +4371,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 72
   },
@@ -4304,7 +4406,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 56
   },
@@ -4339,7 +4441,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 56
   },
@@ -4376,7 +4478,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 56
   },
@@ -4413,7 +4515,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 56
   },
@@ -5327,7 +5429,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 51
   },
@@ -5356,7 +5458,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 67
   },
@@ -5390,7 +5492,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 59
   },
@@ -5908,7 +6010,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 75
   },
@@ -5939,7 +6041,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 67
   },
@@ -5971,7 +6073,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 59
   },
@@ -6288,7 +6390,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 59
   },
@@ -6709,7 +6811,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 59
   },
@@ -7071,7 +7173,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 59
   },
@@ -7103,7 +7205,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "status": "new",
     "relevance_score": 67
   },
