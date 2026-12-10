@@ -1,5 +1,100 @@
 [
   {
+    "title": "Bottom-up Consistent Structure Guided Flow Generation for Deep Incomplete Multi-view Clustering",
+    "authors": [
+      "Meng Liu",
+      "Zhikui Chen",
+      "Jing Gao",
+      "Jianing Zhang",
+      "Peng Li",
+      "Qingchen Zhang"
+    ],
+    "year": 2026,
+    "venue": "ACM International Conference on Multimedia (ACM MM)",
+    "doi": "10.1145/3767308.3835964",
+    "arxiv_id": "",
+    "semantic_scholar_id": "",
+    "openalex_id": "https://openalex.org/W7225298418",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3767308.3835964",
+    "code_url": "",
+    "abstract": "Incomplete multi-view clustering methods recover missing information to restore inherent structure relationships between data, gaining satisfactory performance on pattern mining. However, there still exist two issues that inevitably induce biased imputations of missing information. Those methods learn cross-view generation mappings solely guided by inductive biases on available complete samples for information recovery, which may cause imputation data to deviate from the true distribution of incomplete data. Moreover, most of them leverage sample-level structure alignments to calibrate semantics of imputation data, ignoring inter-view fruitful structures in neighborhoods and clusters. Therefore, a bottom-up consistent structure guided flow generation scheme (TRUE) is proposed via defining an ordinary differential equation of information recovery to underpin end-to-end incomplete data clustering. Specifically, TRUE establishes a cross-view flow matching architecture that leverages a time-dependent vector field to construct the inter-distribution optimal transport path of information recovery, which steers data-driven recovery processes with inter-view continuous flow mappings to realize unbiased imputations faithful to the true distribution of incomplete data. Meanwhile, a multi-hierarchical structure constraint is proposed via defining a bottom-up semantic calibration mechanism to purify the optimal transport path of information recovery from the perspectives of samples, neighborhoods, and clusters, capturing intra-sample and inter-sample structure consistencies to endow imputation data with accurate semantics. Experiments on 5 benchmarks confirm the superiority of TRUE against 9 baselines.",
+    "source": [
+      "openalex"
+    ],
+    "id": "2026-bottom-up-consistent-structure-guided-flow-generation-for-deep-incomplet-b1009195a7",
+    "team": "unknown",
+    "topic": [
+      "IMVC",
+      "deep MVC"
+    ],
+    "first_seen": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "status": "new",
+    "relevance_score": 64
+  },
+  {
+    "title": "Incomplete Multi-view Clustering via Disentangled Factor Learning with Normalizing Flows",
+    "authors": [
+      "Daoyuan Wang",
+      "Wenlan Chen",
+      "Lu Gao",
+      "Fengyi Zhou",
+      "Cheng Liang",
+      "Fei Guo"
+    ],
+    "year": 2026,
+    "venue": "ACM International Conference on Multimedia (ACM MM)",
+    "doi": "10.1145/3767308.3835968",
+    "arxiv_id": "",
+    "semantic_scholar_id": "",
+    "openalex_id": "https://openalex.org/W7225299361",
+    "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3767308.3835968",
+    "code_url": "",
+    "abstract": "Multi-view clustering is often challenged by incomplete observations arising from modality-wise information asymmetry. Existing incomplete multi-view clustering methods typically rely on simple imputation strategies or basic completion techniques, which struggle to capture the distributional heterogeneity and preserve the intrinsic sample relational structures from recovered representations, ultimately leading to suboptimal clustering performance. To address these limitations, we propose DFL (Disentangled Factor Learning with Normalizing Flows), a novel framework that explicitly models the latent generative process for incomplete multi-view clustering. Specifically, we disentangle latent embeddings into class-aware semantic factors and view specific auxiliary factors via conditional normalizing flow, and further imposes mutual information regularization terms to ensure cross-view semantic alignment. Missing views are then reconstructed through invertible flow transformations, which transfer both shared semantics and view-private residuals from observed views to maintain distribution consistency. Furthermore, we introduce a multi-level structural alignment mechanism, comprising prototype-level alignment to synchronize cluster geometry across spaces and pairwise similarity alignment to preserve global inter-sample relational structures. We iteratively refine clustering assignments and representation learning via an expectation-maximization strategy. Extensive experiments on benchmark datasets verify the effectiveness and robustness of the proposed framework for incomplete multi-view clustering.",
+    "source": [
+      "openalex"
+    ],
+    "id": "2026-incomplete-multi-view-clustering-via-disentangled-factor-learning-with-n-088f17f4b3",
+    "team": "unknown",
+    "topic": [
+      "IMVC",
+      "robust MVC",
+      "deep MVC"
+    ],
+    "first_seen": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "status": "new",
+    "relevance_score": 64
+  },
+  {
+    "title": "Graph-regularized deep tensor decomposition for multi-view clustering of heterogeneous healthcare data",
+    "authors": [
+      "Saya Egashira",
+      "Meng Zhao"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2612.09125",
+    "arxiv_id": "",
+    "semantic_scholar_id": "",
+    "openalex_id": "https://openalex.org/W7248828835",
+    "pdf_url": "https://arxiv.org/pdf/2612.09125",
+    "code_url": "",
+    "abstract": "Multi-view clustering has emerged as an important approach for integrating heterogeneous healthcare data and discovering underlying patient subgroups. Tensor decomposition naturally models multidimensional data structures, whereas conventional matrix factorization-based approaches do not explicitly preserve the original feature modes of tensor-valued observations. To integrate structurally heterogeneous data while incorporating hierarchical factorization, we propose a graph-regularized deep tensor decomposition framework for multi-view clustering (GDTD-MVC). GDTD-MVC performs view-specific decomposition and progressively factorizes the participant-mode factors through successive nonnegative factorizations to learn a shared consensus representation. Graph Laplacian regularization preserves local neighborhood structures, while adaptive view weighting accounts for differences in view contributions. An alternating optimization algorithm is developed, and the convergence of its objective values under suitable conditions and its per-iteration computational complexity are analyzed. The proposed method is evaluated through simulation studies and a real-world inflammatory bowel disease multi-omics case study to investigate its clustering performance and representation properties. The simulation results demonstrate the parameter efficiency of tensor feature-mode factorization and the conditional benefits of graph regularization and adaptive view weighting. Overall, the results illustrate the potential of structure-preserving tensor-based representation learning and graph-regularized multi-view integration for analyzing complex multi-view healthcare data.",
+    "source": [
+      "openalex"
+    ],
+    "id": "2026-graph-regularized-deep-tensor-decomposition-for-multi-view-clustering-of-2bcd00c5bd",
+    "team": "unknown",
+    "topic": [
+      "deep MVC"
+    ],
+    "first_seen": "2026-12-10",
+    "last_checked": "2026-12-10",
+    "status": "new",
+    "relevance_score": 56
+  },
+  {
     "title": "Strength Lies in Difference: Complementary Information-Guided Anchor Multi-view Clustering",
     "authors": [
       "Jipeng Deng",
@@ -27,7 +122,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-12-09",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 56
   },
@@ -125,7 +220,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-12-08",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 56
   },
@@ -155,7 +250,7 @@
       "anchor graph"
     ],
     "first_seen": "2026-12-08",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 64
   },
@@ -278,7 +373,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-17",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 56
   },
@@ -443,7 +538,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-14",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 56
   },
@@ -474,7 +569,7 @@
       "federated MVC"
     ],
     "first_seen": "2026-11-14",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 56
   },
@@ -1112,7 +1207,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-10-01",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 64
   },
@@ -1142,7 +1237,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-09-30",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 56
   },
@@ -1173,7 +1268,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-09-29",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 56
   },
@@ -1708,7 +1803,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-18",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 64
   },
@@ -1803,7 +1898,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 72
   },
@@ -1867,7 +1962,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 64
   },
@@ -1902,7 +1997,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 64
   },
@@ -2005,7 +2100,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 64
   },
@@ -2039,7 +2134,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 64
   },
@@ -2072,7 +2167,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 56
   },
@@ -2108,7 +2203,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 72
   },
@@ -2231,6 +2326,39 @@
     ],
     "first_seen": "2026-08-10",
     "last_checked": "2026-08-20",
+    "status": "new",
+    "relevance_score": 56
+  },
+  {
+    "title": "Efficient Multi-View Clustering via Essential Tensorized Bipartite Graph Learning",
+    "authors": [
+      "Wan-Rong Gu",
+      "Junlong Guo",
+      "Hai-Yan Wang",
+      "Guang-Yu Zhang",
+      "Bin Zhang",
+      "Jia-Zhou Chen",
+      "Hong-Min Cai"
+    ],
+    "year": 2025,
+    "venue": "IEEE Transactions on Emerging Topics in Computational Intelligence",
+    "doi": "10.1109/tetci.2024.3502459",
+    "arxiv_id": "",
+    "semantic_scholar_id": "05a3cd2e700776da8bfc2961c9dd58f1c7e4182f",
+    "openalex_id": "",
+    "pdf_url": "https://www.semanticscholar.org/paper/05a3cd2e700776da8bfc2961c9dd58f1c7e4182f",
+    "code_url": "",
+    "abstract": "",
+    "source": [
+      "semantic_scholar"
+    ],
+    "id": "2025-efficient-multi-view-clustering-via-essential-tensorized-bipartite-graph-43f8fdd9c4",
+    "team": "unknown",
+    "topic": [
+      "anchor graph"
+    ],
+    "first_seen": "2026-12-10",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 56
   },
@@ -2510,7 +2638,7 @@
       "MVC"
     ],
     "first_seen": "2026-11-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 56
   },
@@ -2713,7 +2841,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-10-23",
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 56
   },
@@ -2746,7 +2874,7 @@
       "MVC"
     ],
     "first_seen": "2026-10-23",
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 56
   },
@@ -2844,7 +2972,7 @@
       "anchor graph"
     ],
     "first_seen": "2026-10-11",
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 64
   },
@@ -3309,7 +3437,7 @@
       "contrastive MVC"
     ],
     "first_seen": "2026-08-22",
-    "last_checked": "2026-11-12",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 64
   },
@@ -3752,7 +3880,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-14",
-    "last_checked": "2026-11-17",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 72
   },
@@ -3821,7 +3949,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-13",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 64
   },
@@ -4110,7 +4238,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 56
   },
@@ -4141,7 +4269,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 64
   },
@@ -4170,7 +4298,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 56
   },
@@ -4202,7 +4330,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 64
   },
@@ -4302,7 +4430,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 64
   },
@@ -4339,7 +4467,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 64
   },
@@ -4371,7 +4499,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 72
   },
@@ -4406,7 +4534,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 56
   },
@@ -4441,7 +4569,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 56
   },
@@ -4478,7 +4606,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 56
   },
@@ -4515,7 +4643,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 56
   },
@@ -4549,7 +4677,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 56
   },
@@ -5429,7 +5557,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 51
   },
@@ -5458,7 +5586,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 67
   },
@@ -5492,7 +5620,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 59
   },
@@ -5525,7 +5653,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-04",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 59
   },
@@ -5556,7 +5684,7 @@
       "anchor graph"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 51
   },
@@ -5710,7 +5838,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-22",
-    "last_checked": "2026-11-12",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 67
   },
@@ -5777,7 +5905,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-19",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 59
   },
@@ -6010,7 +6138,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 75
   },
@@ -6041,7 +6169,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 67
   },
@@ -6073,7 +6201,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 59
   },
@@ -6390,7 +6518,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 59
   },
@@ -6424,7 +6552,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-11-03",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 59
   },
@@ -6811,7 +6939,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 59
   },
@@ -6843,7 +6971,7 @@
       "contrastive MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-11-23",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 59
   },
@@ -6876,7 +7004,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-11-06",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 51
   },
@@ -6976,7 +7104,7 @@
       "MVC"
     ],
     "first_seen": "2026-10-23",
-    "last_checked": "2026-11-26",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 51
   },
@@ -7173,7 +7301,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 59
   },
@@ -7205,7 +7333,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "status": "new",
     "relevance_score": 67
   },
