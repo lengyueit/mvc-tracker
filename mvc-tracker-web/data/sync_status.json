@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-13",
-  "existing_before": 242,
-  "fetched": 50,
-  "added": 1,
+  "date": "2026-12-14",
+  "existing_before": 243,
+  "fetched": 40,
+  "added": 0,
   "total_after": 243,
   "errors": [
     "semantic_scholar: multi-view clustering: HTTP Error 429: ",
     "openalex: multi-view clustering: HTTP Error 429: Too Many Requests",
     "semantic_scholar: multiview clustering: HTTP Error 429: ",
-    "openalex: multiview clustering: HTTP Error 429: Too Many Requests",
     "semantic_scholar: incomplete multi-view clustering: HTTP Error 429: ",
     "semantic_scholar: incomplete multiview clustering: HTTP Error 429: ",
+    "openalex: incomplete multiview clustering: HTTP Error 429: Too Many Requests",
     "semantic_scholar: partial multi-view clustering: HTTP Error 429: ",
     "openalex: partial multi-view clustering: HTTP Error 429: Too Many Requests",
     "semantic_scholar: unaligned multi-view clustering: HTTP Error 429: ",
+    "openalex: unaligned multi-view clustering: HTTP Error 429: Too Many Requests",
     "semantic_scholar: contrastive multi-view clustering: HTTP Error 429: ",
-    "openalex: contrastive multi-view clustering: HTTP Error 429: Too Many Requests",
     "semantic_scholar: deep multi-view clustering: HTTP Error 429: ",
     "openalex: deep multi-view clustering: HTTP Error 429: Too Many Requests",
     "semantic_scholar: Xinwang Liu multi-view clustering: HTTP Error 429: ",
@@ -25,10 +25,10 @@
     "semantic_scholar: Xi Peng multi-view clustering: HTTP Error 429: ",
     "openalex: Xi Peng multi-view clustering: HTTP Error 429: Too Many Requests",
     "semantic_scholar: Peng Hu multi-view clustering: HTTP Error 429: ",
-    "openalex: Peng Hu multi-view clustering: HTTP Error 429: Too Many Requests",
     "semantic_scholar: Dezhong Peng multi-view clustering: HTTP Error 429: ",
-    "openalex: Dezhong Peng multi-view clustering: HTTP Error 429: Too Many Requests",
     "semantic_scholar: Feiping Nie multi-view clustering: HTTP Error 429: ",
-    "semantic_scholar: Rong Wang multi-view clustering: HTTP Error 429: "
+    "openalex: Feiping Nie multi-view clustering: HTTP Error 429: Too Many Requests",
+    "semantic_scholar: Rong Wang multi-view clustering: HTTP Error 429: ",
+    "openalex: Rong Wang multi-view clustering: HTTP Error 429: Too Many Requests"
   ]
 }
