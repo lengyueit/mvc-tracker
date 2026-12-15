@@ -1,5 +1,98 @@
 [
   {
+    "title": "Learning Sample-Specific View Reliability for Multi-View Clustering under View Imbalance",
+    "authors": [
+      "Zhihan Peng",
+      "Honglin Liu",
+      "Mouxing Yang",
+      "Peng Hu",
+      "Yunfan Li",
+      "Xi Peng"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "",
+    "arxiv_id": "2612.21832v1",
+    "semantic_scholar_id": "",
+    "openalex_id": "",
+    "pdf_url": "http://arxiv.org/pdf/2612.21832v1",
+    "code_url": "",
+    "abstract": "Multi-view clustering commonly assumes that each view provides consistent evidence across all samples. However, even when all views are complete and correctly aligned, the reliability of a view may vary substantially from one sample to another, leading to sample-specific view imbalance. To address this problem, we propose LSVR, a deep multi-view clustering framework that estimates sample-specific view reliability from local neighborhood structures. A neighborhood inconsistent with the other views may reflect either unreliable structure or useful view-specific information. To distinguish these two cases, LSVR evaluates each sample-view neighborhood through i) inter-view verifiability, which measures its support from the remaining views, and ii) intra-view specificity, which characterizes information in the current view that is not captured by the others. These complementary measures jointly determine sample-specific view weights for constructing a fused graph, whose high-confidence neighbors provide structural supervision for refining view-specific representations. Experiments on four synthetically corrupted and three real-world multi-view datasets demonstrate the superior performance of LSVR against eight competing methods. The code is available at https://github.com/XLearning-SCU/2027-AAAI-LSVR.",
+    "source": [
+      "arxiv"
+    ],
+    "id": "2026-learning-sample-specific-view-reliability-for-multi-view-clustering-unde-5d8f02ab69",
+    "team": "xlearning-lab",
+    "topic": [
+      "deep MVC"
+    ],
+    "first_seen": "2026-12-15",
+    "last_checked": "2026-12-15",
+    "status": "new",
+    "relevance_score": 56
+  },
+  {
+    "title": "Topology-Guided Soft Assignment to Perturbed ETF Reference Vectors for Multi-View Clustering",
+    "authors": [
+      "Yu Ouyang",
+      "Jingxuan Li",
+      "Guoqing Chao"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "",
+    "arxiv_id": "2612.20872v1",
+    "semantic_scholar_id": "",
+    "openalex_id": "",
+    "pdf_url": "http://arxiv.org/pdf/2612.20872v1",
+    "code_url": "",
+    "abstract": "Recent studies have introduced equiangular tight frame (ETF) geometry into multi-view representation learning to enhance the separability among different clusters. However, without label supervision, the correspondence between samples and ETF directions cannot be obtained directly, limiting the direct application of ETF geometry to multi-view clustering. To address this issue, we propose Topology-Guided Soft Assignment for Multi-View Clustering (TSA-MVC). First, the topology-guided soft assignment component combines individual and neighborhood assignment distributions and exploits local structural consistency to estimate more reliable soft assignments of samples to perturbed ETF reference vectors. Second, the guarded collaborative collapse component employs capacity reweighting to limit the concentration of samples on a small subset of reference vectors, while reliability weighting and a warm-up stage reduce the interference of uncertain assignments with representation learning. Experiments on six multi-view benchmark datasets show that TSA-MVC improves ACC, NMI, and ARI by an average of 1.55%, 2.64%, and 2.36% over state-ofthe-art baseline methods. Ablation studies also show that each component is effective. Our code is publicly available at https://github.com/night-oy/TSA-MVC.",
+    "source": [
+      "arxiv"
+    ],
+    "id": "2026-topology-guided-soft-assignment-to-perturbed-etf-reference-vectors-for-m-33c6963d7d",
+    "team": "unknown",
+    "topic": [
+      "deep MVC"
+    ],
+    "first_seen": "2026-12-15",
+    "last_checked": "2026-12-15",
+    "status": "new",
+    "relevance_score": 56
+  },
+  {
+    "title": "MAKCL: Memory-Aided Kernel Contrastive Learning for Partially View-Aligned Clustering",
+    "authors": [
+      "Jie Wang",
+      "Zhihuan Lin",
+      "Jianlong Xu"
+    ],
+    "year": 2026,
+    "venue": "ACM International Conference on Multimedia in Asia (MMAsia)",
+    "doi": "10.1145/3862739.3863311",
+    "arxiv_id": "",
+    "semantic_scholar_id": "",
+    "openalex_id": "https://openalex.org/W7250710142",
+    "pdf_url": "https://doi.org/10.1145/3862739.3863311",
+    "code_url": "",
+    "abstract": "Despite the remarkable progress in multi-view clustering, most existing methods still assume that all views are fully aligned, which is often unrealistic in practical scenarios where samples may only be partially matched across views. This partial alignment makes it difficult to effectively exploit both the shared semantics of aligned samples and the latent associations hidden in unaligned data. To address this challenge, we propose a novel Memory-Aided Kernel Contrastive Learning (MAKCL) framework for partially aligned multi-view clustering. MAKCL first employs view-specific autoencoders to preserve view-dependent information while learning a shared latent representation. To reduce cross-view structural discrepancy, it introduces a cross-view structural alignment module that enforces consistency at both instance and structural levels using aligned samples. Furthermore, to fully utilize unaligned data, MAKCL constructs a structure-guided graph based on reliable semantic correlations and performs memory-aided kernel contrastive learning in a shared semantic space. By integrating a memory queue, the model enlarges the negative sample pool and improves contrastive robustness. The use of a Gaussian kernel further enhances the ability to capture nonlinear semantic relationships across views. Extensive experiments on benchmark datasets demonstrate that MAKCL consistently outperforms existing state-of-the-art methods, validating its effectiveness and robustness for partially aligned multi-view clustering.",
+    "source": [
+      "openalex"
+    ],
+    "id": "2026-makcl-memory-aided-kernel-contrastive-learning-for-partially-view-aligne-cfc462870c",
+    "team": "unknown",
+    "topic": [
+      "IMVC",
+      "contrastive MVC",
+      "robust MVC",
+      "deep MVC"
+    ],
+    "first_seen": "2026-12-15",
+    "last_checked": "2026-12-15",
+    "status": "new",
+    "relevance_score": 56
+  },
+  {
     "title": "Bottom-up Consistent Structure Guided Flow Generation for Deep Incomplete Multi-view Clustering",
     "authors": [
       "Meng Liu",
@@ -28,7 +121,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-12-10",
-    "last_checked": "2026-12-12",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 64
   },
@@ -62,7 +155,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-12-10",
-    "last_checked": "2026-12-12",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 64
   },
@@ -90,7 +183,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-12-10",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 56
   },
@@ -122,7 +215,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-12-09",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 56
   },
@@ -192,7 +285,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-12-09",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 56
   },
@@ -220,7 +313,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-12-08",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 56
   },
@@ -250,7 +343,7 @@
       "anchor graph"
     ],
     "first_seen": "2026-12-08",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 64
   },
@@ -373,7 +466,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-17",
-    "last_checked": "2026-12-12",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 56
   },
@@ -473,7 +566,7 @@
       "anchor graph"
     ],
     "first_seen": "2026-11-15",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 56
   },
@@ -505,7 +598,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-11-15",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 64
   },
@@ -538,7 +631,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-14",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 56
   },
@@ -569,7 +662,7 @@
       "federated MVC"
     ],
     "first_seen": "2026-11-14",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 56
   },
@@ -1207,7 +1300,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-10-01",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 64
   },
@@ -1803,7 +1896,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-18",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 64
   },
@@ -1898,7 +1991,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 72
   },
@@ -1962,7 +2055,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 64
   },
@@ -1997,7 +2090,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 64
   },
@@ -2100,7 +2193,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 64
   },
@@ -2134,7 +2227,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 64
   },
@@ -2167,7 +2260,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 56
   },
@@ -2203,7 +2296,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 72
   },
@@ -2328,6 +2421,74 @@
     "last_checked": "2026-08-20",
     "status": "new",
     "relevance_score": 56
+  },
+  {
+    "title": "Incomplete multi-view clustering with cross-view generation via pre-trained transformer",
+    "authors": [
+      "Hang Gao",
+      "Cheng Liu",
+      "Hongmin Sun",
+      "Gao-Yang Li",
+      "Ying Li",
+      "You Zhou",
+      "Wei Du"
+    ],
+    "year": 2025,
+    "venue": "Pattern Recognition",
+    "doi": "10.1016/j.patcog.2025.112166",
+    "arxiv_id": "",
+    "semantic_scholar_id": "94acdb6f5c30562dbb75dcd6553adcd514f075aa",
+    "openalex_id": "",
+    "pdf_url": "https://www.semanticscholar.org/paper/94acdb6f5c30562dbb75dcd6553adcd514f075aa",
+    "code_url": "",
+    "abstract": "",
+    "source": [
+      "semantic_scholar"
+    ],
+    "id": "2025-incomplete-multi-view-clustering-with-cross-view-generation-via-pre-trai-b63b06cd1f",
+    "team": "unknown",
+    "topic": [
+      "IMVC"
+    ],
+    "first_seen": "2026-12-15",
+    "last_checked": "2026-12-15",
+    "status": "new",
+    "relevance_score": 64
+  },
+  {
+    "title": "Cross-view discrepancy-driven dynamic weighting for missing view completion in incomplete multi-view clustering",
+    "authors": [
+      "Hang Gao",
+      "Zuo-Song Cai",
+      "Tao Liang",
+      "Cheng Liu",
+      "Ying Li",
+      "You Zhou",
+      "Wei Du"
+    ],
+    "year": 2025,
+    "venue": "Neural Networks",
+    "doi": "10.1016/j.neunet.2025.108211",
+    "arxiv_id": "",
+    "semantic_scholar_id": "a2c9fb43e9f46079449249e47ce98bee17cbcecf",
+    "openalex_id": "",
+    "pdf_url": "https://www.semanticscholar.org/paper/a2c9fb43e9f46079449249e47ce98bee17cbcecf",
+    "code_url": "",
+    "abstract": "Incomplete Multi-view Clustering (IMVC) aims to uncover the underlying shared clustering structure across different views in the presence of missing information from the views. While numerous view recovery strategies have been proposed to tackle this prominent and challenging problem, most overlook the noise introduced during data recovery, which inevitably degrades clustering performance. To mitigate this issue, we propose a novel dynamically weighted view completion method that leverages cross-view discrepancy information to enhance both view recovery quality and clustering performance. Specifically, we employ cross-view contrastive learning to learn cross-view consistency, which indirectly measures cross-view discrepancies. Since the noise introduced during view recovery is a primary source of cross-view discrepancies in the imputed data, we utilize the learned consistency features to construct a weight matrix that evaluates the quality of the recovered data. To further suppress external noise, both the imputed data and the weight matrix are fed back into the view completion process, refining the recovered views through an instance-level weighted view recovery loss. Additionally, by iteratively optimizing missing view completion and discrepancy learning, our dynamic weighting strategy progressively reduces noise and enhances clustering performance. Extensive experiments on multiple incomplete benchmark datasets demonstrate that our method outperforms state-of-the-art approaches in both missing view completion and clustering performance. The code is available at the following repository: https://anonymous.4open.science/r/DWMVC-2E5C.",
+    "source": [
+      "semantic_scholar"
+    ],
+    "id": "2025-cross-view-discrepancy-driven-dynamic-weighting-for-missing-view-complet-f318490b50",
+    "team": "unknown",
+    "topic": [
+      "IMVC",
+      "contrastive MVC",
+      "robust MVC"
+    ],
+    "first_seen": "2026-12-15",
+    "last_checked": "2026-12-15",
+    "status": "new",
+    "relevance_score": 64
   },
   {
     "title": "Multi-View Clustering via High-Order Bipartite Graph Learning and Tensor Low-Rank Representation",
@@ -2674,7 +2835,7 @@
       "MVC"
     ],
     "first_seen": "2026-11-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 56
   },
@@ -3196,7 +3357,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-09-03",
-    "last_checked": "2026-10-28",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 56
   },
@@ -3756,7 +3917,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-20",
-    "last_checked": "2026-10-28",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 56
   },
@@ -3786,7 +3947,7 @@
       "anchor graph"
     ],
     "first_seen": "2026-08-20",
-    "last_checked": "2026-10-28",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 64
   },
@@ -4018,7 +4179,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-11",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 56
   },
@@ -4214,7 +4375,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 64
   },
@@ -4274,7 +4435,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 56
   },
@@ -4305,7 +4466,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 64
   },
@@ -4334,7 +4495,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 56
   },
@@ -4366,7 +4527,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 64
   },
@@ -4466,7 +4627,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 64
   },
@@ -4503,7 +4664,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 64
   },
@@ -4535,7 +4696,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 72
   },
@@ -4570,7 +4731,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 56
   },
@@ -4605,7 +4766,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 56
   },
@@ -4642,7 +4803,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 56
   },
@@ -4872,7 +5033,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-11-06",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 64
   },
@@ -5068,7 +5229,7 @@
       "anchor graph"
     ],
     "first_seen": "2026-09-03",
-    "last_checked": "2026-10-20",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 59
   },
@@ -5497,7 +5658,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-11",
-    "last_checked": "2026-12-05",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 51
   },
@@ -5593,7 +5754,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 51
   },
@@ -5622,7 +5783,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 67
   },
@@ -5656,7 +5817,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 59
   },
@@ -6174,7 +6335,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 75
   },
@@ -6205,7 +6366,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 67
   },
@@ -6237,7 +6398,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 59
   },
@@ -6458,7 +6619,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-11",
-    "last_checked": "2026-11-23",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 51
   },
@@ -6554,7 +6715,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 59
   },
@@ -6618,7 +6779,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 59
   },
@@ -6647,7 +6808,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 51
   },
@@ -6975,7 +7136,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 59
   },
@@ -7007,7 +7168,7 @@
       "contrastive MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 59
   },
@@ -7040,7 +7201,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 51
   },
@@ -7073,7 +7234,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 51
   },
@@ -7337,7 +7498,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 59
   },
@@ -7369,7 +7530,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-14",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 67
   },
@@ -7621,7 +7782,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-11",
-    "last_checked": "2026-11-23",
+    "last_checked": "2026-12-15",
     "status": "new",
     "relevance_score": 51
   },
