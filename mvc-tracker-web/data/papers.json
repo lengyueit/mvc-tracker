@@ -9,6 +9,68 @@
     "year": 2026,
     "venue": "arXiv",
     "doi": "",
+    "arxiv_id": "2612.32852v2",
+    "semantic_scholar_id": "",
+    "openalex_id": "",
+    "pdf_url": "http://arxiv.org/pdf/2612.32852v2",
+    "code_url": "",
+    "abstract": "Multi-view clustering aims to uncover a consensus cluster structure from heterogeneous views of the same objects. Prototype-based methods summarize the clusters of each view with semantic prototypes and align them across views. However, missing views and feature noise distort local neighborhood structures and shift view-specific prototypes, rendering cross-view correspondences ambiguous and prone to many-to-one matches. Establishing reliable and reciprocal prototype correspondences under such degradation therefore remains challenging. We propose ReCAP, an imputation-free framework for Reciprocal Cyclic cAlibration of cross-view Prototypes under incomplete and noisy settings. ReCAP first applies mutual k-nearest-neighbor graph contrastive learning to preserve reliable local neighborhoods and stabilize prototype estimation. It then constructs sample-mediated cyclic transitions that propagate probability mass from each source prototype through the samples and prototypes of another view and back to the source view. Maximizing the probability of returning to the source prototype couples forward and backward transitions; we prove that, in the zero-loss limit, the two directional transitions reduce to a permutation and its inverse, i.e., a reciprocal one-to-one correspondence. A visitation regularizer further prevents the returned mass from collapsing onto a few prototypes. Experiments on six benchmark datasets demonstrate competitive or superior clustering performance under incomplete, noisy, and compound degradation settings, while further analyses support the effectiveness of cyclic prototype calibration. Our code is available at https://github.com/UeharaSetsuYu/ReCAP.",
+    "source": [
+      "arxiv"
+    ],
+    "id": "2026-cross-view-prototype-calibration-via-reciprocal-cyclic-transitions-for-i-af7f03c1e0",
+    "team": "unknown",
+    "topic": [
+      "IMVC",
+      "contrastive MVC",
+      "robust MVC"
+    ],
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "status": "new",
+    "relevance_score": 56
+  },
+  {
+    "title": "Cross-View Prototype Calibration via Reciprocal Cyclic Transitions for Incomplete and Noisy Multi-View Clustering",
+    "authors": [
+      "Yuchen Lin",
+      "Kunpeng Xu",
+      "Lifei Chen"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "10.48550/arxiv.2612.32852",
+    "arxiv_id": "",
+    "semantic_scholar_id": "",
+    "openalex_id": "https://openalex.org/W7253983764",
+    "pdf_url": "https://arxiv.org/pdf/2612.32852",
+    "code_url": "",
+    "abstract": "Multi-view clustering aims to uncover a consensus cluster structure from heterogeneous views of the same objects. Prototype-based methods summarize the clusters of each view with semantic prototypes and align them across views. However, missing views and feature noise distort local neighborhood structures and shift view-specific prototypes, rendering cross-view correspondences ambiguous and prone to many-to-one matches. Establishing reliable and reciprocal prototype correspondences under such degradation therefore remains challenging. We propose ReCAP, an imputation-free framework for Reciprocal Cyclic cAlibration of cross-view Prototypes under incomplete and noisy settings. ReCAP first applies mutual k-nearest-neighbor graph contrastive learning to preserve reliable local neighborhoods and stabilize prototype estimation. It then constructs sample-mediated cyclic transitions that propagate probability mass from each source prototype through the samples and prototypes of another view and back to the source view. Maximizing the probability of returning to the source prototype couples forward and backward transitions; we prove that, in the zero-loss limit, the two directional transitions reduce to a permutation and its inverse, i.e., a reciprocal one-to-one correspondence. A visitation regularizer further prevents the returned mass from collapsing onto a few prototypes. Experiments on six benchmark datasets demonstrate competitive or superior clustering performance under incomplete, noisy, and compound degradation settings, while further analyses support the effectiveness of cyclic prototype calibration. Our code is available at https://github.com/UeharaSetsuYu/ReCAP.",
+    "source": [
+      "openalex"
+    ],
+    "id": "2026-cross-view-prototype-calibration-via-reciprocal-cyclic-transitions-for-i-825d1a2b69",
+    "team": "unknown",
+    "topic": [
+      "IMVC",
+      "contrastive MVC",
+      "robust MVC"
+    ],
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "status": "new",
+    "relevance_score": 56
+  },
+  {
+    "title": "Cross-View Prototype Calibration via Reciprocal Cyclic Transitions for Incomplete and Noisy Multi-View Clustering",
+    "authors": [
+      "Yuchen Lin",
+      "Kunpeng Xu",
+      "Lifei Chen"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "",
     "arxiv_id": "2612.32852v1",
     "semantic_scholar_id": "",
     "openalex_id": "",
@@ -58,7 +120,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-12-15",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 56
   },
@@ -87,7 +149,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-12-15",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 56
   },
@@ -152,7 +214,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-12-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -246,7 +308,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-12-09",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 56
   },
@@ -344,7 +406,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-12-08",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 56
   },
@@ -374,7 +436,7 @@
       "anchor graph"
     ],
     "first_seen": "2026-12-08",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -497,7 +559,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-17",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 56
   },
@@ -597,7 +659,7 @@
       "anchor graph"
     ],
     "first_seen": "2026-11-15",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 56
   },
@@ -662,7 +724,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-14",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 56
   },
@@ -1331,7 +1393,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-10-01",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -1927,7 +1989,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-18",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -2022,7 +2084,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 72
   },
@@ -2086,7 +2148,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -2121,7 +2183,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -2224,7 +2286,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -2258,7 +2320,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -2291,7 +2353,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 56
   },
@@ -2327,7 +2389,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 72
   },
@@ -2452,6 +2514,71 @@
     "last_checked": "2026-08-20",
     "status": "new",
     "relevance_score": 56
+  },
+  {
+    "title": "Fast Incomplete Multi-view Clustering with Adaptive Similarity Completion and Reconstruction",
+    "authors": [
+      "Deng Xu",
+      "Chao Zhang",
+      "Cong Guo",
+      "Chunlin Chen",
+      "Hua-Xiong Li"
+    ],
+    "year": 2025,
+    "venue": "AAAI Conference on Artificial Intelligence",
+    "doi": "10.1609/aaai.v39i20.35478",
+    "arxiv_id": "",
+    "semantic_scholar_id": "074c3f3f6213a9f0bb971a27632c5bbed16d4920",
+    "openalex_id": "",
+    "pdf_url": "https://doi.org/10.1609/aaai.v39i20.35478",
+    "code_url": "",
+    "abstract": "Recently, anchor-based incomplete multi-view clustering (IMVC) has been widely adopted for fast clustering, but most existing approaches still encounter some issues: (1) They generally rely on the observed samples to construct anchor graphs, ignoring the potentially useful information of missing instances. (2) Most methods attempt to learn a consensus anchor graph, failing to fully excavate the complementary information and high-order correlations across views. (3) They generally apply post-processing on learned anchor graph to seek latent embeddings, making them not globally-optimal. To address these issues, this paper proposes a novel fast IMVC approach with Adaptive Similarity Completion and Reconstruction (ASCR), which unifies anchor learning, anchor-sample similarity construction and completion, and latent multi-view embedding learning in a joint framework. Specifically, ASCR learns an anchor-sample similarity graph for each view, and the missing values are fulfilled to mitigate the adverse effects. To explore the consistent and complementary information across views, ASCR simultaneously seeks the view-specific anchor embeddings and sample embeddings in a latent subspace by similarity reconstruction, which not only preserves the semantic information into latent embeddings but also enhances the low-rank property of similarity graphs, achieving a reliable graph completion process. Furthermore, the high-order cross-view correlations are explored with tensor-based regularization. Extensive experimental results demonstrate the superiority and efficiency of ASCR compared with SOTA approaches.",
+    "source": [
+      "semantic_scholar"
+    ],
+    "id": "2025-fast-incomplete-multi-view-clustering-with-adaptive-similarity-completio-a672d2914f",
+    "team": "unknown",
+    "topic": [
+      "IMVC",
+      "anchor graph"
+    ],
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "status": "new",
+    "relevance_score": 72
+  },
+  {
+    "title": "Dual Completion Learning for Incomplete Multi-View Clustering",
+    "authors": [
+      "Qiang-Qiang Shen",
+      "Xuanqi Zhang",
+      "Shu-Qin Wang",
+      "Yuan-Man Li",
+      "Yong-Sheng Liang",
+      "Yong-Yong Chen"
+    ],
+    "year": 2025,
+    "venue": "IEEE Transactions on Emerging Topics in Computational Intelligence",
+    "doi": "10.1109/TETCI.2024.3451562",
+    "arxiv_id": "",
+    "semantic_scholar_id": "4f9db02e2c64cccc7523e46aab82dc6bc9914bf7",
+    "openalex_id": "",
+    "pdf_url": "https://www.semanticscholar.org/paper/4f9db02e2c64cccc7523e46aab82dc6bc9914bf7",
+    "code_url": "",
+    "abstract": "Incomplete Multi-View Clustering (IMVC) offers a way to analyze incomplete data, facilitating the inference of unobserved and missing data points through completion techniques. However, existing IMVC methods, predominantly depending on either data completion or similarity matrix completion, failed to uncover the inherent geometric structure and potential complementary information between intra- and inter-views, causing incomplete similarity matrices to further tear apart the connections between views. To address this problem, we propose Dual Completion Learning for Incomplete Multi-view Clustering (DCIMC), which elaborately designs data completion and similarity tensor completion, and fuses both of them into a unified model to effectively recover the missing samples and similarities. Concretely, in data completion, DCIMC utilizes subspace clustering to recover the missing and unknown instances directly. Meanwhile, in similarity tensor completion, DCIMC introduces the idea of tensor completion to make better use of the high-order complementary information from multi-view data. By fusing the dual completions, missing information and complementary information in each completion are fully explored by each other, reciprocally enhancing one another to boost the accuracy of our clustering algorithm. Experimental results on various datasets show the effectiveness of the proposed DCIMC. Moreover, our DCIMC also achieved superior or comparable performance in an extended comparison with recent deep learning-based multi-view clustering algorithms.",
+    "source": [
+      "semantic_scholar"
+    ],
+    "id": "2025-dual-completion-learning-for-incomplete-multi-view-clustering-2a8e573af7",
+    "team": "unknown",
+    "topic": [
+      "IMVC",
+      "deep MVC"
+    ],
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-24",
+    "status": "new",
+    "relevance_score": 64
   },
   {
     "title": "Neighbor-Based Completion for Addressing Incomplete Multiview Clustering",
@@ -2766,7 +2893,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-11-16",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -2800,7 +2927,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-16",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -2836,7 +2963,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-11-16",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 56
   },
@@ -2900,7 +3027,7 @@
       "MVC"
     ],
     "first_seen": "2026-11-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 56
   },
@@ -3359,7 +3486,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-09-15",
-    "last_checked": "2026-11-09",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 56
   },
@@ -3391,7 +3518,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-09-06",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 56
   },
@@ -3734,7 +3861,7 @@
       "IMVC"
     ],
     "first_seen": "2026-08-21",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -4044,7 +4171,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-17",
-    "last_checked": "2026-11-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -4077,7 +4204,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-17",
-    "last_checked": "2026-11-09",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 56
   },
@@ -4142,7 +4269,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-14",
-    "last_checked": "2026-12-19",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 72
   },
@@ -4211,7 +4338,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-13",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -4338,7 +4465,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -4407,7 +4534,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -4440,7 +4567,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -4500,7 +4627,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 56
   },
@@ -4531,7 +4658,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -4560,7 +4687,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 56
   },
@@ -4592,7 +4719,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -4692,7 +4819,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -4729,7 +4856,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 64
   },
@@ -4761,7 +4888,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 72
   },
@@ -4796,7 +4923,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 56
   },
@@ -4831,7 +4958,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 56
   },
@@ -4868,7 +4995,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 56
   },
@@ -5819,7 +5946,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 51
   },
@@ -5848,7 +5975,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 67
   },
@@ -5882,7 +6009,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 59
   },
@@ -5915,7 +6042,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 59
   },
@@ -6400,7 +6527,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 75
   },
@@ -6431,7 +6558,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 67
   },
@@ -6463,7 +6590,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 59
   },
@@ -6559,7 +6686,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-11-02",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 51
   },
@@ -6780,7 +6907,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 59
   },
@@ -7166,7 +7293,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-21",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 59
   },
@@ -7201,7 +7328,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 59
   },
@@ -7563,7 +7690,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 59
   },
@@ -7595,7 +7722,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-23",
+    "last_checked": "2026-12-24",
     "status": "new",
     "relevance_score": 67
   },
