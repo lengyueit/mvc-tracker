@@ -1,5 +1,34 @@
 [
   {
+    "title": "Topology-Guided Soft Assignment to Perturbed ETF Reference Vectors for Multi-View Clustering",
+    "authors": [
+      "Yu Ouyang",
+      "Jingxuan Li",
+      "Guoqing Chao"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "doi": "",
+    "arxiv_id": "2612.20872v2",
+    "semantic_scholar_id": "",
+    "openalex_id": "",
+    "pdf_url": "http://arxiv.org/pdf/2612.20872v2",
+    "code_url": "",
+    "abstract": "Recent studies have introduced equiangular tight frame (ETF) geometry into multi-view representation learning to enhance the separability among different clusters. However, without label supervision, the correspondence between samples and ETF directions cannot be obtained directly, limiting the direct application of ETF geometry to multi-view clustering. To address this issue, we propose Topology-Guided Soft Assignment for Multi-View Clustering (TSA-MVC). First, the topology-guided soft assignment component combines individual and neighborhood assignment distributions and exploits local structural consistency to estimate more reliable soft assignments of samples to perturbed ETF reference vectors. Second, the guarded collaborative collapse component employs capacity reweighting to limit the concentration of samples on a small subset of reference vectors, while reliability weighting and a warm-up stage reduce the interference of uncertain assignments with representation learning. Experiments on six multi-view benchmark datasets show that TSA-MVC improves ACC, NMI, and ARI by an average of 1.55%, 2.64%, and 2.36% over state-of-the-art baseline methods. Ablation studies also show that each component is effective.",
+    "source": [
+      "arxiv"
+    ],
+    "id": "2026-topology-guided-soft-assignment-to-perturbed-etf-reference-vectors-for-m-ecba5d287c",
+    "team": "unknown",
+    "topic": [
+      "deep MVC"
+    ],
+    "first_seen": "2026-12-26",
+    "last_checked": "2026-12-26",
+    "status": "new",
+    "relevance_score": 56
+  },
+  {
     "title": "Cross-View Prototype Calibration via Reciprocal Cyclic Transitions for Incomplete and Noisy Multi-View Clustering",
     "authors": [
       "Yuchen Lin",
@@ -26,7 +55,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 56
   },
@@ -57,7 +86,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 56
   },
@@ -120,7 +149,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-12-15",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 56
   },
@@ -214,7 +243,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-12-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 64
   },
@@ -308,7 +337,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-12-09",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 56
   },
@@ -406,7 +435,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-12-08",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 56
   },
@@ -436,7 +465,7 @@
       "anchor graph"
     ],
     "first_seen": "2026-12-08",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 64
   },
@@ -559,7 +588,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-17",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 56
   },
@@ -659,7 +688,7 @@
       "anchor graph"
     ],
     "first_seen": "2026-11-15",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 56
   },
@@ -724,7 +753,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-14",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 56
   },
@@ -1393,7 +1422,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-10-01",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 64
   },
@@ -1989,7 +2018,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-18",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 64
   },
@@ -2084,7 +2113,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 72
   },
@@ -2148,7 +2177,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 64
   },
@@ -2183,7 +2212,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 64
   },
@@ -2286,7 +2315,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 64
   },
@@ -2353,7 +2382,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 56
   },
@@ -2389,7 +2418,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 72
   },
@@ -2893,7 +2922,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-11-16",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 64
   },
@@ -2927,7 +2956,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-11-16",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 64
   },
@@ -2963,7 +2992,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-11-16",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 56
   },
@@ -3027,7 +3056,7 @@
       "MVC"
     ],
     "first_seen": "2026-11-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 56
   },
@@ -3518,7 +3547,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-09-06",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 56
   },
@@ -4627,7 +4656,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 56
   },
@@ -4658,7 +4687,7 @@
       "safe MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 64
   },
@@ -4687,7 +4716,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 56
   },
@@ -4719,7 +4748,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 64
   },
@@ -4819,7 +4848,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 64
   },
@@ -4856,7 +4885,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 64
   },
@@ -4888,7 +4917,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 72
   },
@@ -4923,7 +4952,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 56
   },
@@ -4958,7 +4987,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 56
   },
@@ -4995,7 +5024,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 56
   },
@@ -5230,6 +5259,37 @@
     "relevance_score": 64
   },
   {
+    "title": "Bidirectional Attentive Multi-View Clustering",
+    "authors": [
+      "Ji-Tao Lu",
+      "F. Nie",
+      "Xia Dong",
+      "Rong Wang",
+      "Xue-Long Li"
+    ],
+    "year": 2024,
+    "venue": "IEEE Transactions on Knowledge and Data Engineering",
+    "doi": "10.1109/TKDE.2023.3312794",
+    "arxiv_id": "",
+    "semantic_scholar_id": "ec864c87e632517deb12f2e527077e92b2ecd58c",
+    "openalex_id": "",
+    "pdf_url": "https://www.semanticscholar.org/paper/ec864c87e632517deb12f2e527077e92b2ecd58c",
+    "code_url": "",
+    "abstract": "The key challenge of multi-view graph-based clustering is to mine consistent clustering structures from multiple graphs. Existing works seek clustering decisions from either multiple spectral embeddings or multiple affinity matrices, ignoring the interactions among them. To address this problem, we propose a Bidirectional Attentive Multi-view Clustering (BAMC) model to explore a consensus space w.r.t. spectral embedding and affinity matrix simultaneously, where they can promote each other to mine richer structural information from multiple graphs. BAMC is composed of a Spectral Embedding Learning (SEL) module, an Affinity Matrix Learning (AML) module, and a Bidirectional Attentive Clustering (BAC) module. SEL seeks consensus spectral embeddings by aligning the distributions of elements sampled from subspaces spanned by multiple spectral embeddings. AML learns a consensus affinity matrix from input affinity matrices. BAC guarantees consistency between the learned consensus spectral embeddings and the affinity matrix. To balance their effects, it also assigns adaptive weights to SEL and AML's objective functions. To solve the optimization problem involved in BAMC, we propose an efficient algorithm based on the Majority-Minimization framework with an ingenious surrogate problem. Extensive experiments on several synthetic and real-world datasets demonstrate the superb performance of BAMC.",
+    "source": [
+      "semantic_scholar"
+    ],
+    "id": "2024-bidirectional-attentive-multi-view-clustering-9b1ba850e5",
+    "team": "nwpu-nie",
+    "topic": [
+      "safe MVC"
+    ],
+    "first_seen": "2026-12-26",
+    "last_checked": "2026-12-26",
+    "status": "new",
+    "relevance_score": 51
+  },
+  {
     "title": "Scalable and parameter-free fusion graph learning for multi-view clustering",
     "authors": [
       "Yu Duan",
@@ -5256,7 +5316,7 @@
       "MVC"
     ],
     "first_seen": "2026-10-11",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 51
   },
@@ -5946,7 +6006,7 @@
       "MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 51
   },
@@ -5975,7 +6035,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 67
   },
@@ -6009,7 +6069,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 59
   },
@@ -6042,7 +6102,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 59
   },
@@ -6527,7 +6587,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 75
   },
@@ -6558,7 +6618,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 67
   },
@@ -6590,7 +6650,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 59
   },
@@ -6686,7 +6746,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-11-02",
-    "last_checked": "2026-12-24",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 51
   },
@@ -6907,7 +6967,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 59
   },
@@ -7003,6 +7063,40 @@
     "last_checked": "2026-12-19",
     "status": "new",
     "relevance_score": 51
+  },
+  {
+    "title": "Efficient correntropy-based multi-view clustering with anchor graph embedding",
+    "authors": [
+      "Ben Yang",
+      "Xue-Tao Zhang",
+      "Ba-Dong Chen",
+      "F. Nie",
+      "Zhiping Lin",
+      "Zhi-Xiong Nan"
+    ],
+    "year": 2021,
+    "venue": "Neural Networks",
+    "doi": "10.1016/j.neunet.2021.11.027",
+    "arxiv_id": "",
+    "semantic_scholar_id": "f1fa527f8683153acadcf00e1c48ad43b32e6201",
+    "openalex_id": "",
+    "pdf_url": "https://www.semanticscholar.org/paper/f1fa527f8683153acadcf00e1c48ad43b32e6201",
+    "code_url": "",
+    "abstract": "Although multi-view clustering has received widespread attention due to its far superior performance to single-view clustering, it still faces the following issues: (1) high computational cost, considering the introduction of multi-view information, reduces the clustering efficiency greatly; (2) complex noises and outliers, existed in real-world data, pose a huge challenge to the robustness of clustering algorithms. Currently, how to increase the efficiency and robustness has become two important issues of multi-view clustering. To cope with the above issues, an efficient correntropy-based multi-view clustering algorithm (ECMC) is proposed in this paper, which can not only improve clustering efficiency by constructing embedded anchor graph and utilizing nonnegative matrix factorization (NMF), but also enhance the robustness by exploring correntropy to suppress various noises and outliers. To further improve clustering efficiency, one of the factors of NMF is constrained to be an indicator matrix instead of a traditional non-negative matrix, so that the categories of samples can be obtained directly without any extra operation. Subsequently, a novel half-quadratic-based strategy is proposed to optimize the non-convex objective function of ECMC. Finally, extensive experiments on eight real-world datasets and eighteen noisy datasets show that ECMC can guarantee faster speed and better robustness than other state-of-the-art multi-view clustering algorithms.",
+    "source": [
+      "semantic_scholar"
+    ],
+    "id": "2021-efficient-correntropy-based-multi-view-clustering-with-anchor-graph-embe-c727235834",
+    "team": "unknown",
+    "topic": [
+      "anchor graph",
+      "safe MVC",
+      "robust MVC"
+    ],
+    "first_seen": "2026-12-26",
+    "last_checked": "2026-12-26",
+    "status": "new",
+    "relevance_score": 59
   },
   {
     "title": "One Pass Late Fusion Multi-view Clustering",
@@ -7328,7 +7422,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 59
   },
@@ -7427,6 +7521,36 @@
     ],
     "first_seen": "2026-08-10",
     "last_checked": "2026-12-19",
+    "status": "new",
+    "relevance_score": 51
+  },
+  {
+    "title": "Auto-weighted multi-view clustering via spectral embedding",
+    "authors": [
+      "Shao-Jun Shi",
+      "F. Nie",
+      "Rong Wang",
+      "Xue-Long Li"
+    ],
+    "year": 2020,
+    "venue": "Neurocomputing",
+    "doi": "10.1016/j.neucom.2020.02.071",
+    "arxiv_id": "",
+    "semantic_scholar_id": "af391a7a836dc43da5933a85e5285968e7207d0f",
+    "openalex_id": "",
+    "pdf_url": "https://www.semanticscholar.org/paper/af391a7a836dc43da5933a85e5285968e7207d0f",
+    "code_url": "",
+    "abstract": "Abstract As is well-known, multi-view clustering has attracted considerable attention since many benchmark data sets exist heterogeneous features. Previous multi-view spectral clustering methods mainly contain two steps: 1) constructing multiple similarity graphs; 2) performing K-means (KM) clustering. The two-step strategy cannot acquire optimal results since the clustering performance highly relies on the constructed similarity graphs. To address this drawback, a unified framework named as an Auto-weighted Multi-view Clustering via Spectral Embedding (AMCSE) is presented. In the new proposed method, it can consider the clustering capacity heterogeneity of different views as well as directly obtain the clustering results. More importantly, the unified framework can make multiple graph learning guide the clustering result discretization, while the latter is in turn to conduct to learn better spectral embedding. A series of experiments are conducted on six real-world data sets, and the clustering results verify that the proposed method is not only effective but also efficient, comparing with state-of-the-art graph-based multi-view clustering approaches.",
+    "source": [
+      "semantic_scholar"
+    ],
+    "id": "2020-auto-weighted-multi-view-clustering-via-spectral-embedding-2a80494408",
+    "team": "nwpu-nie",
+    "topic": [
+      "MVC"
+    ],
+    "first_seen": "2026-12-26",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 51
   },
@@ -7690,7 +7814,7 @@
       "robust MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 59
   },
@@ -7722,7 +7846,7 @@
       "deep MVC"
     ],
     "first_seen": "2026-08-10",
-    "last_checked": "2026-12-25",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 67
   },
@@ -8110,6 +8234,36 @@
     "relevance_score": 59
   },
   {
+    "title": "Re-Weighted Discriminatively Embedded $K$ -Means for Multi-View Clustering",
+    "authors": [
+      "Jinglin Xu",
+      "Jun-Wei Han",
+      "F. Nie",
+      "Xue-Long Li"
+    ],
+    "year": 2017,
+    "venue": "IEEE Transactions on Image Processing",
+    "doi": "10.1109/TIP.2017.2665976",
+    "arxiv_id": "",
+    "semantic_scholar_id": "33ed73adaf90f1d0f99b90c5c2e2a91ee6c8e3b5",
+    "openalex_id": "",
+    "pdf_url": "http://ir.opt.ac.cn/handle/181661/28918",
+    "code_url": "",
+    "abstract": "Recent years, more and more multi-view data are widely used in many real-world applications. This kind of data (such as image data) is high dimensional and obtained from different feature extractors, which represents distinct perspectives of the data. How to cluster such data efficiently is a challenge. In this paper, we propose a novel multi-view clustering framework, called re-weighted discriminatively embedded  $K$ -means, for this task. The proposed method is a multi-view least-absolute residual model, which induces robustness to efficiently mitigates the influence of outliers and realizes dimension reduction during multi-view clustering. Specifically, the proposed model is an unsupervised optimization scheme, which utilizes iterative re-weighted least squares to solve least-absolute residual and adaptively controls the distribution of multiple weights in a re-weighted manner only based on its own low-dimensional subspaces and a common clustering indicator matrix. Furthermore, theoretical analysis (including optimality and convergence analysis) and the optimization algorithm are also presented. Compared with several state-of-the-art multi-view clustering methods, the proposed method substantially improves the accuracy of the clustering results on widely used benchmark data sets, which demonstrates the superiority of the proposed work.",
+    "source": [
+      "semantic_scholar"
+    ],
+    "id": "2017-re-weighted-discriminatively-embedded-k-means-for-multi-view-clustering-85b904c769",
+    "team": "unknown",
+    "topic": [
+      "robust MVC"
+    ],
+    "first_seen": "2026-12-26",
+    "last_checked": "2026-12-26",
+    "status": "new",
+    "relevance_score": 51
+  },
+  {
     "title": "Multi-View Clustering and Semi-Supervised Classification with Adaptive Neighbours",
     "authors": [
       "F. Nie",
@@ -8221,7 +8375,7 @@
       "MVC"
     ],
     "first_seen": "2026-12-07",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-26",
     "status": "new",
     "relevance_score": 51
   }
