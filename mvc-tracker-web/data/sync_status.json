@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "existing_before": 259,
   "fetched": 48,
-  "added": 0,
-  "total_after": 259,
+  "added": 1,
+  "total_after": 260,
   "errors": [
     "semantic_scholar: multi-view clustering: HTTP Error 429: ",
     "semantic_scholar: multiview clustering: HTTP Error 429: ",
