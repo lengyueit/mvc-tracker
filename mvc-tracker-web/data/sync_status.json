@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-30",
-  "existing_before": 259,
-  "fetched": 48,
-  "added": 1,
+  "date": "2026-12-31",
+  "existing_before": 260,
+  "fetched": 53,
+  "added": 0,
   "total_after": 260,
   "errors": [
     "semantic_scholar: multi-view clustering: HTTP Error 429: ",
@@ -16,7 +16,6 @@
     "semantic_scholar: Xinwang Liu multi-view clustering: HTTP Error 429: ",
     "semantic_scholar: Changqing Zhang multi-view clustering: HTTP Error 429: ",
     "semantic_scholar: Xi Peng multi-view clustering: HTTP Error 429: ",
-    "semantic_scholar: Peng Hu multi-view clustering: HTTP Error 429: ",
     "semantic_scholar: Dezhong Peng multi-view clustering: HTTP Error 429: ",
     "semantic_scholar: Feiping Nie multi-view clustering: HTTP Error 429: ",
     "semantic_scholar: Rong Wang multi-view clustering: HTTP Error 429: ",
@@ -29,6 +28,7 @@
     "semantic_scholar: Yazhou Ren multi-view clustering: HTTP Error 429: ",
     "semantic_scholar: Jie Xu multi-view clustering: HTTP Error 429: ",
     "semantic_scholar: Yong Liu multi-view clustering: HTTP Error 429: ",
-    "semantic_scholar: Huayi Tang multi-view clustering: HTTP Error 429: "
+    "semantic_scholar: Huayi Tang multi-view clustering: HTTP Error 429: ",
+    "semantic_scholar: Songcan Chen multi-view clustering: HTTP Error 429: "
   ]
 }
